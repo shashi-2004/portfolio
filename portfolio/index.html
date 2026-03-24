@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Shashi Varma portfolio featuring projects, skills, coding profiles, and resume download."
+    />
+    <title>My Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js" defer></script>
+  </head>
+  <body data-theme="dark">
+    <div id="tsparticles" class="particle-canvas" aria-hidden="true"></div>
+    <div class="shape-layer" id="shape-layer" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="header-inner container">
+        <button
+          class="mobile-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Toggle navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a class="nav-link active" href="#home">Home</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#projects">Projects</a>
+          <a class="nav-link" href="#certificates">Certificates</a>
+          <a class="nav-link" href="#coding-profiles">Profiles</a>
+          <a class="nav-link" href="#achievements">Achievements</a>
+          <a class="nav-link" href="#education">Education</a>
+          <a class="nav-link" href="#resume">Resume</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            class="icon-button theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to light mode"
+            title="Switch theme"
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">&#9728;</span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">&#9790;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-content reveal">
+          <p class="hero-greeting">Hi, I&apos;m</p>
+          <h1>Shashi Varma</h1>
+          <p class="hero-tagline">
+            <span class="tagline-star">&#10023;</span>
+            Software Developer building practical web and ML solutions
+            <span class="tagline-star">&#10023;</span>
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#projects">
+              View Projects
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a class="secondary-button" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="about">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>About Me</h2>
+            <div class="heading-line"></div>
+            <p>
+              Passionate software developer building real-world applications, with
+              growing expertise in full-stack development, machine learning, and
+              NLP.
+            </p>
+          </div>
+
+          <div class="about-layout reveal">
+            <div class="profile-photo-card">
+              <img class="profile-photo" src="./assets/images/profile.jpg" alt="Portrait of Shashi Varma" />
+            </div>
+
+            <article class="about-copy">
+              <p>
+                I&apos;m Shashi Varma, an aspiring software engineer focused on building
+                practical, user-centered applications. I enjoy solving real
+                problems through clean code, thoughtful implementation, and
+                project-driven learning.
+              </p>
+              <p>
+                My core strengths include JavaScript, Python, React, and machine
+                learning. I&apos;m especially interested in full-stack development and
+                building systems that connect strong frontend experiences with
+                intelligent backend functionality.
+              </p>
+              <p>
+                I&apos;m also exploring ML and NLP through hands-on projects that
+                improve problem-solving, product thinking, and real-world impact.
+                My goal is to keep growing into a developer who can build reliable,
+                scalable software from idea to deployment.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="skills">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Skills &amp; Technologies</h2>
+            <div class="heading-line"></div>
+            <p>Technologies and tools I use to design, build, and ship projects.</p>
+          </div>
+
+          <div class="skills-badges reveal" aria-label="Skills and technologies">
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/c++.png" alt="C++ icon" />
+              <span>C++</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/python.png" alt="Python icon" />
+              <span>Python</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/java.png" alt="Java icon" />
+              <span>Java</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/js.jpg" alt="JavaScript icon" />
+              <span>JavaScript</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/html.png" alt="HTML icon" />
+              <span>HTML</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/css.png" alt="CSS icon" />
+              <span>CSS</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/react.jpg" alt="React icon" />
+              <span>React</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/django.png" alt="Django icon" />
+              <span>Django</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/ml.svg" alt="Machine Learning icon" />
+              <span>Machine Learning</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/scikit-learn.png" alt="Scikit-learn icon" />
+              <span>Scikit-learn</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/NLP.jpg" alt="NLP icon" />
+              <span>NLP</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/sql.png" alt="SQL icon" />
+              <span>SQL</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/git.png" alt="Git icon" />
+              <span>Git</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/github.png" alt="GitHub icon" />
+              <span>GitHub</span>
+            </article>
+            <article class="skill-badge">
+              <img class="skill-badge-icon" src="./assets/images/skills/jupyter.png" alt="Jupyter icon" />
+              <span>Jupyter</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="projects">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Projects</h2>
+            <div class="heading-line"></div>
+            <p>Selected work that reflects my development and problem-solving approach.</p>
+          </div>
+
+          <div class="projects-grid reveal">
+            <article class="project-card large-card">
+              <div class="project-thumb thumb-nlp">
+                <div class="thumb-badge">NLP</div>
+                <div class="thumb-title">SMS Spam Predictor</div>
+              </div>
+              <div class="project-body">
+                <h3>SMS Spam Predictor</h3>
+                <h4>Spam Detection using NLP</h4>
+                <p>
+                  A machine learning-based SMS spam detection system that
+                  classifies messages as spam or not using natural language
+                  processing techniques with an interactive interface for
+                  real-time predictions.
+                </p>
+                <div class="tag-list">
+                  <span>Python</span>
+                  <span>NLP</span>
+                  <span>Streamlit</span>
+                  <span>Machine Learning</span>
+                </div>
+                <a href="https://github.com/shashi-2004/sms-spam-classifier" target="_blank" rel="noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card large-card">
+              <div class="project-thumb thumb-water">
+                <div class="thumb-badge">ML</div>
+                <div class="thumb-title">Water Scarcity Prediction</div>
+              </div>
+              <div class="project-body">
+                <h3>Water Scarcity Prediction</h3>
+                <p>
+                  A predictive system that analyzes water usage patterns and
+                  environmental data to forecast water scarcity trends, helping
+                  in better planning and resource management.
+                </p>
+                <div class="tag-list">
+                  <span>Python</span>
+                  <span>Flask</span>
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>Machine Learning</span>
+                </div>
+                <a href="https://github.com/shashi-2004/waterscarcity_pridection" target="_blank" rel="noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+
+            <article class="project-card large-card">
+              <div class="project-thumb thumb-portfolio">
+                <div class="thumb-badge">ML</div>
+                <div class="thumb-title">Pet Health Tracker</div>
+              </div>
+              <div class="project-body">
+                <h3>Pet Health Tracker</h3>
+                <p>
+                  A Flask-based pet health tracking application that helps monitor
+                  pet wellness data and supports prediction-driven insights using
+                  machine learning.
+                </p>
+                <div class="tag-list">
+                  <span>Python</span>
+                  <span>Machine Learning</span>
+                  <span>Flask</span>
+                </div>
+                <a href="https://github.com/shashi-2004/pet_health_tracker" target="_blank" rel="noopener noreferrer">
+                  View on GitHub
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="certificates">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Certificates</h2>
+            <div class="heading-line"></div>
+            <p>Certifications and course completions that reflect my continuous learning.</p>
+          </div>
+
+          <div class="certificate-grid reveal">
+            <a
+              class="certificate-card"
+              href="https://drive.google.com/file/d/1k4Vb_iu9F1hJljJnNJXEXphlA8zOehb0/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="certificate-preview-image"
+                src="./assets/images/certificates/DBMS.png"
+                alt="DBMS certificate"
+              />
+              <div class="certificate-card-body">
+                <h3>DBMS Certificate</h3>
+                <p>Issued by: Scaler</p>
+                <p class="certificate-subtitle">Completed DBMS Course on Scaler</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+
+            <a
+              class="certificate-card"
+              href="https://drive.google.com/file/d/18SxeG9RkBn3RLg4csW48_VRVOsLwRAWa/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="certificate-preview-image"
+                src="./assets/images/certificates/DSA_CERTIFICATE.png"
+                alt="DSA certificate"
+              />
+              <div class="certificate-card-body">
+                <h3>DSA Certificate</h3>
+                <p>Issued by: Fifth Force</p>
+                <p class="certificate-subtitle">
+                  Completed Data Structures &amp; Algorithms Training
+                </p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+
+            <a
+              class="certificate-card"
+              href="https://drive.google.com/file/d/1Fw5IWi-p09IE6UiG97CEErfKojJrBlAo/view?usp=drive_link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img
+                class="certificate-preview-image"
+                src="./assets/images/certificates/cloud_computing.png"
+                alt="Cloud Computing certificate"
+              />
+              <div class="certificate-card-body">
+                <h3>Cloud Computing Certificate</h3>
+                <p>Issued by: NPTEL</p>
+                <p class="certificate-subtitle">Completed via NPTEL Online Certification</p>
+                <span class="certificate-link-cta">View Certificate</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="coding-profiles">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Coding Profiles</h2>
+            <div class="heading-line"></div>
+            <p>Platforms where I code, share work, and keep improving my skills.</p>
+          </div>
+
+          <div class="profiles-grid reveal">
+            <a
+              class="profile-link-card"
+              href="https://github.com/shashi-2004"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="profile-platform-icon">
+                <img src="./assets/images/codingicons/github.png" alt="GitHub icon" />
+              </span>
+              <h3>GitHub</h3>
+              <p>Explore repositories and project code.</p>
+              <span class="profile-link-cta">View Profile</span>
+            </a>
+            <a
+              class="profile-link-card"
+              href="https://www.geeksforgeeks.org/profile/shashivaraeo5"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="profile-platform-icon">
+                <img src="./assets/images/codingicons/gfg.png" alt="GeeksforGeeks icon" />
+              </span>
+              <h3>GeeksforGeeks</h3>
+              <p>Practice-focused coding and technical learning.</p>
+              <span class="profile-link-cta">View Profile</span>
+            </a>
+            <a
+              class="profile-link-card"
+              href="https://leetcode.com/u/Shashi12004/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="profile-platform-icon">
+                <img src="./assets/images/codingicons/leetcode.png" alt="LeetCode icon" />
+              </span>
+              <h3>LeetCode</h3>
+              <p>Problem solving and algorithm practice.</p>
+              <span class="profile-link-cta">View Profile</span>
+            </a>
+            <a
+              class="profile-link-card"
+              href="https://www.linkedin.com/in/shashi-varma/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span class="profile-platform-icon">
+                <img src="./assets/images/codingicons/linkedin.png" alt="LinkedIn icon" />
+              </span>
+              <h3>LinkedIn</h3>
+              <p>Professional profile and networking.</p>
+              <span class="profile-link-cta">Connect</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="achievements">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Achievements</h2>
+            <div class="heading-line"></div>
+            <p>Highlights that reflect consistency, problem solving, and competitive coding progress.</p>
+          </div>
+
+          <div class="achievement-grid reveal">
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">300+</div>
+              <h3>Solved 300+ DSA Problems</h3>
+              <p>Built strong data structures and algorithms fundamentals through regular coding practice and problem-solving.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">50D</div>
+              <h3>Completed 50 Days Challenge</h3>
+              <p>Maintained daily coding discipline and consistency by successfully completing a focused 50 days challenge.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">1700+</div>
+              <h3>Contest Rating 1700+</h3>
+              <p>Reached a 1700+ contest rating through consistent participation and improving competitive programming performance.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">486</div>
+              <h3>Weekly Contest Global Rank 486</h3>
+              <p>Achieved a global rank of 486 in a weekly contest, reflecting speed, accuracy, and strong problem-solving under pressure.</p>
+            </article>
+
+            <article class="achievement-card">
+              <div class="achievement-icon" aria-hidden="true">3 Star</div>
+              <h3>3 Star Badge in C++ on HackerRank</h3>
+              <p>Earned a 3 star C++ badge on HackerRank by demonstrating solid language proficiency and coding skills.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="education">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Education</h2>
+            <div class="heading-line"></div>
+            <p>My academic journey from school to engineering, focused on building a strong technical foundation.</p>
+          </div>
+
+          <div class="education-timeline reveal">
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">2022 - Present</span>
+                  <span class="education-type">B.Tech Program</span>
+                </div>
+                <h3>Bachelor of Technology in Computer Science Engineering</h3>
+                <h4>Lovely Professional University</h4>
+                <p class="education-score">CGPA: 7.19 (Present)</p>
+                <p>
+                  Pursuing a computer science engineering degree with focus on software
+                  development, web technologies, JavaScript, Python, and machine
+                  learning through practical coursework and project-based learning.
+                </p>
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">2020 - 2022</span>
+                  <span class="education-type">Intermediate</span>
+                </div>
+                <h3>Intermediate / Senior Secondary Education</h3>
+                <h4>Higher Secondary Studies</h4>
+                <p class="education-score">Percentage: 95.3%</p>
+                <p>
+                  Completed intermediate education with emphasis on analytical
+                  thinking, core academic subjects, and the preparation that led
+                  into engineering and technical studies.
+                </p>
+              </div>
+            </article>
+
+            <article class="education-card">
+              <div class="education-marker" aria-hidden="true"></div>
+              <div class="education-content">
+                <div class="education-topline">
+                  <span class="education-range">2018 - 2020</span>
+                  <span class="education-type">School</span>
+                </div>
+                <h3>School Education</h3>
+                <h4>Foundational Academic Studies</h4>
+                <p class="education-score">Percentage: 76%</p>
+                <p>
+                  Built the academic foundation, discipline, and curiosity that
+                  later shaped my interest in computers, problem solving, and
+                  technology-driven learning.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section resume-section" id="resume">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Download My Resume</h2>
+            <div class="heading-line"></div>
+            <p>
+              For a complete overview of my education, skills, and experience,
+              please download my resume.
+            </p>
+          </div>
+
+          <div class="resume-cta reveal">
+            <a class="primary-button resume-button" href="./assets/resume/resume.pdf" download>
+              <span aria-hidden="true">&#10515;</span>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-section" id="contact">
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2>Contact Me</h2>
+            <div class="heading-line"></div>
+            <p>Feel free to reach out to me for any inquiries or opportunities.</p>
+          </div>
+
+          <div class="contact-layout reveal">
+            <form class="contact-form">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your Name" />
+
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                placeholder="your.email@example.com"
+              />
+
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                placeholder="Your message..."
+              ></textarea>
+
+              <button class="primary-button submit-button" type="submit">
+                Send Message
+              </button>
+            </form>
+
+            <aside class="contact-info">
+              <h3>Contact Information</h3>
+              <p>
+                You can connect with me directly through email or my professional
+                profiles below.
+              </p>
+
+              <div class="contact-item">
+                <div class="contact-icon">@</div>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:shashi.varma112004@gamil.com">shashi.varma112004@gamil.com</a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">GH</div>
+                <div>
+                  <strong>GitHub</strong>
+                  <a href="https://github.com/shashi-2004" target="_blank" rel="noreferrer">
+                    github.com/shashi-2004
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-icon">in</div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <a href="https://www.linkedin.com/in/shashi-varma" target="_blank" rel="noreferrer">
+                    linkedin.com/in/shashi-varma
+                  </a>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2026 Shashi Varma. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="https://github.com/shashi-2004" target="_blank" rel="noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/shashi-varma" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a href="./assets/resume/resume.pdf" download>Resume</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./js/script.js" defer></script>
+  </body>
+</html>
+
+
+
